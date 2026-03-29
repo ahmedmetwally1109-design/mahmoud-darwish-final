@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Neuro-Link Core v9",
+        "category": "Neurolinks",
+        "price": 4999.99,
+        "description": "Direct brain-computer interface module for seamless data processing. Bypasses optic nerves for 0ms latency interfacing. Includes quantum encryption chip.",
+        "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=600&fit=crop",
+        "rating": 4.9,
+        "availability": "In Stock"
+    },
+    {
+        "id": 2,
+        "name": "Optic K-Eye Retrofit",
+        "category": "Implants",
+        "price": 2450.00,
+        "description": "Advanced synthetic eye replacement. Features thermal vision, HUD overlay, and 120x optical zoom capabilities. Iris color can be altered via app.",
+        "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=600&h=600&fit=crop",
+        "rating": 4.8,
+        "availability": "Limited Stock"
+    },
+    {
+        "id": 3,
+        "name": "Mantis Arm Blades",
+        "category": "Implants",
+        "price": 8900.00,
+        "description": "Sub-dermal concealed fore-arm blades. Made from monomolecular carbon nanotube edge. Extremely lethal and restricted in Sector 4.",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=600&fit=crop",
+        "rating": 4.7,
+        "availability": "Out of Stock"
+    },
+    {
+        "id": 4,
+        "name": "Aero-Drone Phantom X",
+        "category": "Drones",
+        "price": 1200.00,
+        "description": "Stealth surveillance drone with optical camouflage. Silent rotor technology and bio-mimicry flight patterns. Flight time: 48 hours.",
+        "image": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=600&h=600&fit=crop",
+        "rating": 4.6,
+        "availability": "In Stock"
+    },
+    {
+        "id": 5,
+        "name": "Holo-Projector Cuff",
+        "category": "Gadgets",
+        "price": 399.99,
+        "description": "Wrist-mounted 3D holographic interface. Compatible with all Neuro-Links. Projects solid-light keyboards and interactive nodes.",
+        "image": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?w=600&h=600&fit=crop",
+        "rating": 4.5,
+        "availability": "In Stock"
+    },
+    {
+        "id": 6,
+        "name": "Titanium Exospine",
+        "category": "Implants",
+        "price": 12500.00,
+        "description": "Complete spinal column reinforcement. Increases physical lifting capacity by 400% and completely synchronizes motor functions to prevent injury.",
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=600&fit=crop",
+        "rating": 5.0,
+        "availability": "Pre-order"
+    },
+    {
+        "id": 7,
+        "name": "Synapse Accelerator",
+        "category": "Neurolinks",
+        "price": 3200.00,
+        "description": "Reflex booster chip. Perceive the world at 0.5x speed during adrenaline peaks. Essential for rapid response scenarios.",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=600&fit=crop",
+        "rating": 4.9,
+        "availability": "In Stock"
+    },
+    {
+        "id": 8,
+        "name": "Plasma Emitter Ring",
+        "category": "Gadgets",
+        "price": 850.00,
+        "description": "A micro-plasma cutter concealed in a premium tungsten carbide ring. Can cut through level-3 secure plating in seconds.",
+        "image": "https://images.unsplash.com/photo-1620023847244-a169b81b5a93?w=600&h=600&fit=crop",
+        "rating": 4.4,
+        "availability": "In Stock"
+    },
+    {
+        "id": 9,
+        "name": "Hunter-Killer Drone Swarm",
+        "category": "Drones",
+        "price": 5400.00,
+        "description": "Package of 6 autonomous micro-drones. Linked to local AI targeting network. Non-lethal stun darts loadout standard.",
+        "image": "https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?w=600&h=600&fit=crop",
+        "rating": 4.7,
+        "availability": "In Stock"
+    },
+    {
+        "id": 10,
+        "name": "Synthetic Blood Filters",
+        "category": "Implants",
+        "price": 1800.00,
+        "description": "Cardiovascular retrofits filtering 99.9% of airborne and ingested toxins. Complete immunity to Class-2 bio-hazards.",
+        "image": "https://images.unsplash.com/photo-1530026405186-ed1f4956ce84?w=600&h=600&fit=crop",
+        "rating": 4.8,
+        "availability": "In Stock"
+    },
+    {
+        "id": 11,
+        "name": "Memory Drive 5PB",
+        "category": "Neurolinks",
+        "price": 950.00,
+        "description": "Cerebral storage expansion. Download entire libraries, martial arts techniques, or multiple language packs instantly.",
+        "image": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?w=600&h=600&fit=crop",
+        "rating": 4.6,
+        "availability": "In Stock"
+    },
+    {
+        "id": 12,
+        "name": "Hover-Board Nexus-V",
+        "category": "Gadgets",
+        "price": 2100.00,
+        "description": "Anti-gravity personal transport. Max speed 85 mph. Magnetic locking keeps boots attached during high-G maneuvers.",
+        "image": "https://images.unsplash.com/photo-1510133744874-09688dfcaeb9?w=600&h=600&fit=crop",
+        "rating": 4.8,
+        "availability": "In Stock"
+    },
+    {
+        "id": 13,
+        "name": "Goliath Heavy Lifter",
+        "category": "Drones",
+        "price": 8900.00,
+        "description": "Industrial grade quad-rotor transport drone. Capable of lifting 2.5 tons. Fully automated logistics programming.",
+        "image": "https://images.unsplash.com/photo-1526406915894-7bcd65f60845?w=600&h=600&fit=crop",
+        "rating": 4.5,
+        "availability": "Limited Stock"
+    },
+    {
+        "id": 14,
+        "name": "Vocal Modulator Larynx",
+        "category": "Implants",
+        "price": 1400.00,
+        "description": "Throat implant allowing perfect replication of any heard voice. Built-in ultra-sonic frequencies for breaking glass.",
+        "image": "https://images.unsplash.com/photo-1549487222-79015cda77d2?w=600&h=600&fit=crop",
+        "rating": 4.3,
+        "availability": "In Stock"
+    },
+    {
+        "id": 15,
+        "name": "Quantum Decoder Chip",
+        "category": "Gadgets",
+        "price": 5000.00,
+        "description": "Portable code breaker. Interfaces with standard ICE and decrypts 256-bit encryption in mere nanoseconds.",
+        "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=600&fit=crop",
+        "rating": 4.9,
+        "availability": "In Stock"
+    },
+    {
+        "id": 16,
+        "name": "Empathy Dampener",
+        "category": "Neurolinks",
+        "price": 2200.00,
+        "description": "Chemical-electrical bypass for the amygdala. Complete emotional control for high-stress corporate negotiations.",
+        "image": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=600&h=600&fit=crop",
+        "rating": 4.1,
+        "availability": "In Stock"
+    },
+    {
+        "id": 17,
+        "name": "Sub-dermal Armor",
+        "category": "Implants",
+        "price": 6700.00,
+        "description": "Kevlar-weave polymer inserted under the skin. Stops 9mm rounds point blank. Unnoticeable to physical touch.",
+        "image": "https://images.unsplash.com/photo-1536643265731-5f25a5857dd8?w=600&h=600&fit=crop",
+        "rating": 4.8,
+        "availability": "In Stock"
+    },
+    {
+        "id": 18,
+        "name": "Nano-Med Kit",
+        "category": "Gadgets",
+        "price": 600.00,
+        "description": "Injection cylinder packed with restorative nano-bots. Instantly clots wounds, repairs minor tissue damage temporarily.",
+        "image": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&h=600&fit=crop",
+        "rating": 5.0,
+        "availability": "In Stock"
+    },
+    {
+        "id": 19,
+        "name": "Spectre EMP Grenade",
+        "category": "Gadgets",
+        "price": 1200.00,
+        "description": "Pin-pulled localized electromagnetic pulse generator. Disables all non-hardened electronics within a 15-meter radius.",
+        "image": "https://images.unsplash.com/photo-1579567761406-4684ee0c75b6?w=600&h=600&fit=crop",
+        "rating": 4.6,
+        "availability": "Limited Stock"
+    },
+    {
+        "id": 20,
+        "name": "Corpo-Link Terminal",
+        "category": "Neurolinks",
+        "price": 8800.00,
+        "description": "Direct access port to the global corporate grid. Requires extensive ice-breakers to install. Highly illegal.",
+        "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&h=600&fit=crop",
+        "rating": 4.9,
+        "availability": "Out of Stock"
+    }
+]
